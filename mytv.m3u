@@ -1,62 +1,62 @@
 #EXTM3U url-tvg="https://raw.githubusercontent.com/sggc/SD-EPG/main/EPG/sggc.xml.gz" catchup="append"  catchup-source="?playbackbegin=${(b)yyyyMMddHHmmss}&playbackend=${(e)yyyyMMddHHmmss}"
 #EXTINF:-1 tvg-id="ch00000000000000001128" tvg-name="CCTV1" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV1.png"  group-title="央视频道",CCTV1
-http://192.168.3.91:50003/play/index.m3u8?sign=vOTHJvjVmvxnLOoZu1X13b9eJ00%2BHwnovkGumGoxajDZhzEgvz%2FWYIsGDtsBqJtf
+http://192.168.3.91:50003/play/index.m3u8?sign=mqm1B%2FWufXKyuEgbBlPNKnW3Nyl8F4ob9LeodLZQUY0D9JwzFMmoslBOwfYRZ6We%2FCNif%2FgY3Iz2CTpNBS5L3A%3D%3D
 http://192.168.3.91:1905/608807420
 #EXTINF:-1 tvg-id="ch00000000000000001219" tvg-name="CCTV2" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV2.png"  group-title="央视频道",CCTV2
-http://192.168.3.91:50003/play/index.m3u8?sign=H6XBda5g780UdUZzjvl42Ttv95joqn8j36Ge36gj%2FnsoowukXB40hZ5lnKrKph6S
+http://192.168.3.91:50003/play/index.m3u8?sign=bq0BqmPBSDvrwovb3V8SI4J2yKBOG7N3xJmsFy%2Bsz72UK74kSnvLKhi9d2dJhbIDaKFcUI3RIuIUgr4WouBqQg%3D%3D
 http://192.168.3.91:1905/631780532
 #EXTINF:-1 tvg-id="ch00000000000000001357" tvg-name="CCTV3" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV3.png"  group-title="央视频道",CCTV3
-http://192.168.3.91:50003/play/index.m3u8?sign=hXf6woNA2Izs61jhP0aokob9KIKHAkVaDJDyuTlS1Nqna2WvTJg0cuAtE9mAPdcH
+http://192.168.3.91:50003/play/index.m3u8?sign=5n8kv1brkaYm1P%2BWe%2BhSDt0rLS6OUBUCyR0H6nPF7ae9urrmaAFapSjNU8BFwJYHTzgRb3R65Si2DzMDxYJK%2FQ%3D%3D
 http://192.168.3.91:1905/624878271
 #EXTINF:-1 tvg-id="ch00000000000000001261" tvg-name="CCTV4" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV4.png"  group-title="央视频道",CCTV4
-http://192.168.3.91:50003/play/index.m3u8?sign=G4oU8ZR74Q4g5vXDdrmOFhhYRe3geuTYCenqEG%2BnndRpAVAePCw074x8TXP84May
+http://192.168.3.91:50003/play/index.m3u8?sign=OCtu%2BQhW4QqUklGGTOY%2Fj5O%2FjTzlSeI9vM8egmWWxjSszNMKbsPzCby67aTmi9dohC1WnudL6COeAEL40qdPrw%3D%3D
 http://192.168.3.91:1905/631780421
 #EXTINF:-1 tvg-id="ch00000000000000001358" tvg-name="CCTV5" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5.png"  group-title="央视频道",CCTV5
-http://192.168.3.91:50003/play/index.m3u8?sign=xv74xo7HEhLdoE%2FttRikJGpMJFDAZBJM7Xn0TESQRmw2%2BMvOhlQC%2FFYqRwyYvMtI
+http://192.168.3.91:50003/play/index.m3u8?sign=zpVnng6AFjpX%2FtndcJtb7fBLkq%2Ft6GrEj7gpwfR0cfE%2F4pWy9Pa67sTct6KnKT7EVRSVcxjksXKKnS0ECy0oWg%3D%3D
 http://192.168.3.91:1905/641886683
 #EXTINF:-1 tvg-id="ch00000000000000001086" tvg-name="CCTV5+" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV5+.png" group-title="央视频道",CCTV5+
-http://192.168.3.91:50003/play/index.m3u8?sign=dwH8luq0XxP9g3rK9CcPOlySQYZqog9ULFlUDnm3%2FGIGUhHY8SCJvy7UrOyg0icG
+http://192.168.3.91:50003/play/index.m3u8?sign=fM7KtjTzMXedIcY%2FslAQLm0irxAk9ttSVICMkrmnPYHtu67jSGu3IuVWyJprIjHDtW3Wqfk1AhPWks6nS1cycg%3D%3D
 http://192.168.3.91:1905/641886773
 #EXTINF:-1 tvg-id="ch00000000000000001359" tvg-name="CCTV6" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV6.png"  group-title="央视频道",CCTV6
-http://192.168.3.91:50003/play/index.m3u8?sign=6d2ud1gKGWz%2FXaVBA5kPE%2BTNWKyTLPCZU3T7mTw%2BBBA8oH3oeU9DvlLH8Fky6L8C
+http://192.168.3.91:50003/play/index.m3u8?sign=3Hr7bh4100%2FGBwB0vwhv4Nfyz9ysUfUuZ0rXMrV9jZ0%2FjQ7Qfg%2FD9NcYtuKKixNVG5VcNZiT88bztpRy1f8kUA%3D%3D
 http://192.168.3.91:1905/624878396
 #EXTINF:-1 tvg-id="ch00000000000000001220" tvg-name="CCTV7" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV7.png"  group-title="央视频道",CCTV7
-http://192.168.3.91:50003/play/index.m3u8?sign=uemdZlB8l5CPNUDpjZQxX5VoYGntMtPVonxqdYbKD66Zjx4qMakXev9ws2sr7HtH
+http://192.168.3.91:50003/play/index.m3u8?sign=zVZziu%2FBr6BO43ysC17toOBK8slT8vJyPO5eyZ0etjcqASSagxa45%2FvJTlMcqT1eG9%2FLfkwFh8owOGFeKU3dKA%3D%3D
 http://192.168.3.91:1905/673168121
 #EXTINF:-1 tvg-id="ch00000000000000001360" tvg-name="CCTV8" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV8.png"  group-title="央视频道",CCTV8
-http://192.168.3.91:50003/play/index.m3u8?sign=O6zaLz0WDpJEWywaekq0C3s2wHHE5BUX2E5inNG7YJ4j85%2FJEZtzr4V7bpzNC%2B64
+http://192.168.3.91:50003/play/index.m3u8?sign=5FQKOuGsjyhR7c4y4IPKklfGr7osk5aVdS6WRu7XkyHwjfXyq4GY%2FU3zUPWqOGsOiN%2FrTqIPPKYHxMDNehuxfw%3D%3D
 http://192.168.3.91:1905/624878356
 #EXTINF:-1 tvg-id="ch00000000000000001171" tvg-name="CCTV9" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV9.png"  group-title="央视频道",CCTV9
-http://192.168.3.91:50003/play/index.m3u8?sign=wWkZuTrx7Ii32GlvK1uhPAKyYosdnuLUVDKjxV4WObEFECWXM5ZzQ7hn1MKu7Abz
+http://192.168.3.91:50003/play/index.m3u8?sign=XQ13uJy2hKmMj8CbrTK6wHh5QMB9lR7aAVm%2BTx1hgmi2MzFMYTpb2AUHwCbxB4BzzR%2BgoSgGKdmnkxlldO8yZw%3D%3D
 http://192.168.3.91:1905/673168140
 #EXTINF:-1 tvg-id="ch00000000000000001221" tvg-name="CCTV10" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV10.png"  group-title="央视频道",CCTV10
-http://192.168.3.91:50003/play/index.m3u8?sign=ZwM0zKglW7rTLsmDmOtECQQjyWa91wwS98N708zLNyLRfjGxcM04XFiOYlIJQVnJ
+http://192.168.3.91:50003/play/index.m3u8?sign=U1GUnQkQ%2F5aOI2j0r1VzRkUb2OGZPOcpDfkOnOV9zkD3K%2Fahh%2BXWZ%2BY4%2BkqzMqeWIh4UwXSb3Tdw%2FOSvEVWWMg%3D%3D
 http://192.168.3.91:1905/624878405
 #EXTINF:-1 tvg-id="ch00000000000000001013" tvg-name="CCTV11" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV11.png"  group-title="央视频道",CCTV11
-http://192.168.3.91:50003/play/index.m3u8?sign=JMWQxkLyyptdWuU4aiU9B98Go%2FfeijQBemBKWAkXquufZOE7UBocwi3mYUVmS9J3
+http://192.168.3.91:50003/play/index.m3u8?sign=wkq9krsZXINrh6qLinap078J3WpAQLDTjwwgiU4wLK5utRsJNYOb%2BODdZAtPQvmtd7McyHUJyfhTREY5iyZHZA%3D%3D
 http://192.168.3.91:1905/667987558
 #EXTINF:-1 tvg-id="ch00000000000000001222" tvg-name="CCTV12" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV12.png"  group-title="央视频道",CCTV12
-http://192.168.3.91:50003/play/index.m3u8?sign=WjiDDDZS%2FzrSfMGIkMcVKhHYE%2BIc877hoaxHeDzF6h%2FAFOaVKidZxVL9cE4KNiRk
+http://192.168.3.91:50003/play/index.m3u8?sign=hKbNeiqJmfGc%2BXgmdK%2B7tnp2HXdUnvE3EJ0hP0W6WuF%2B2f3DSK8jcC0UUei09Ia%2B41yywVv4ysrLKwUn8VxdYA%3D%3D
 http://192.168.3.91:1905/673168185
 #EXTINF:-1 tvg-id="ch00000000000000001157" tvg-name="CCTV13" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV13.png"  group-title="央视频道",CCTV13
-http://192.168.3.91:50003/play/index.m3u8?sign=vOTHJvjVmvxnLOoZu1X13YJbUuJL0Mq3eUki2AByBuFdqJ8cI3b80DXcy3Zi%2B250
+http://192.168.3.91:50003/play/index.m3u8?sign=v2p8W2Jr89RvY%2FDR1%2BlL%2BhDpEuX%2BZYw6ed3aQRaBr4J6%2BWUQOkdCXWArJPf56Yt8D87fHPQceHaa7Z%2FyKVebpw%3D%3D
 http://192.168.3.91:1905/608807423
 #EXTINF:-1 tvg-id="ch00000000000000001223" tvg-name="CCTV14" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV14.png"  group-title="央视频道",CCTV14
-http://192.168.3.91:50003/play/index.m3u8?sign=K%2BDinnQsgU6eE6i%2FcGq%2BZhLpU5AQx61TGD1rjeS93XTIh%2BaVyBkFjsgIbsAnQoa0
+http://192.168.3.91:50003/play/index.m3u8?sign=jiMbZDDdQvame6vzkqktFb8d%2FdBJRMkSJX1bHdM0o%2BqmHR3uA7%2BbCcy7NfW5Z9hRbIB3szlMABxp6iasodjX1w%3D%3D
 http://192.168.3.91:1905/624878440
 #EXTINF:-1 tvg-id="ch00000000000000001015" tvg-name="CCTV15" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV15.png"  group-title="央视频道",CCTV15
-http://192.168.3.91:50003/play/index.m3u8?sign=MK%2BaPLDUsQtLG7WNp5FYF0LWEuBR%2FTziq3h%2B1YsqlG6%2BHio%2F7CaAIoW5Psy6stpT
+http://192.168.3.91:50003/play/index.m3u8?sign=6wehyI3FrcI%2FrMTUBTS3dtHDIaLRxfK15MrXZ9qYaqbHGSxsqWzq2MkdLA7K8cGNipwcEAofR1ebq6180%2FyUsg%3D%3D
 http://192.168.3.91:1905/673168223
 #EXTINF:-1 tvg-id="ch00000000000000001016" tvg-name="CCTV16" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV16.png"  group-title="央视频道",CCTV16
-http://192.168.3.91:50003/play/index.m3u8?sign=KuNm7vzdeNijxwVsbKLFBL1%2BOHB1hMaXuNeN5ldOuK%2F%2FdNkKnCwMedn8GzNs%2Biot
+http://192.168.3.91:50003/play/index.m3u8?sign=KuNm7vzdeNijxwVsbKLFBIKiMh4MKQByVI9Hdtchq7t%2Bn%2BAMAcpPKT9T2g9NUCMN
 http://192.168.3.91:1905/relay/ysp-cctv164k.m3u8
 #EXTINF:-1 tvg-id="ch00000000000000001300" tvg-name="CCTV17" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV17.png"  group-title="央视频道",CCTV17
-http://192.168.3.91:50003/play/index.m3u8?sign=nwWIjug9KxXdYGNLbxojfzpCPkohrLTn8UnFF3a6kWAhzWbZUMAIc0mDJlHcMPEI
+http://192.168.3.91:50003/play/index.m3u8?sign=AQ0VSH%2F5r%2Fmu6oH4pK%2F7399KQPNkICrR5hHqRyIsPjhHToRzG4k3tXaPdSVoYYZZTN%2Bm8CFPUIS2exC7isTVXw%3D%3D
 http://192.168.3.91:1905/673168256
 #EXTINF:-1 tvg-id="ch00000000000000001969" tvg-name="CCTV4K" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CCTV4K.png"  group-title="央视频道",CCTV4K
-http://192.168.3.91:1905/relay/ysp-cctv4k.m3u8
+http://192.168.3.91:50003/play/index.m3u8?sign=cpfO3IUG3%2BlodhbLIOH%2B%2BkcUKxzNEPI3vo8OOfxGDOubaBESBcc2rKJ2cycID2Do6DzZgyk2nW6u54N9P3d3QA%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001158" tvg-name="CGTN" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CGTN.png"  group-title="央视频道",CGTN
-http://192.168.3.91:50003/play/index.m3u8?sign=Upt0qEqgMzm4Dth81BtKAyWNZ2C82pK0h11Pre4KTQ0bFNxLOPYIenAz%2FYsJWM56
+http://192.168.3.91:50003/play/index.m3u8?sign=Upt0qEqgMzm4Dth81BtKA6diCGm%2BbPUKBVKsTX9hHkswuSN%2FzWXGzle0Sr29BgiW
 http://192.168.3.91:1905/609017205
 
 
