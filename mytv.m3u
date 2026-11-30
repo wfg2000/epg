@@ -61,11 +61,11 @@ http://192.168.3.91:1905/609017205
 
 
 #EXTINF:-1 tvg-name="山东卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/山东卫视4K.png",山东卫视
-http://192.168.3.91:50003/play/index.m3u8?sign=pCfVxhzNMHB7m9sVY9KnEnWEj%2B4HEYG6fjQ3505SSbaFivLmLZOP0CL1srvtya8D
+http://192.168.3.91:50003/play/index.m3u8?sign=JtrVOR1YU%2Fg77KeitGESBcJQNTosIvLxjYBtcytHEZsNiP%2BnKhQmmkSw3rAayIp1
 #EXTINF:-1 tvg-name="湖南卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/湖南卫视4K.png",湖南卫视
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="江苏卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/江苏卫视4K.png",江苏卫视
-http://192.168.3.91:1905/623899368
+http://192.168.3.91:50003/play/index.m3u8?sign=YsKZC5lwC77m1VCJpn7fF8FZfykPihVmKz8C1RhoMAhqul1pBAZ23wbseVZx1Ctg
 #EXTINF:-1 tvg-name="浙江卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/浙江卫视4K.png",浙江卫视
 http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 http://192.168.3.91:1905/relay/ysp-zjws.m3u8
@@ -79,9 +79,9 @@ http://192.168.3.91:1905/proxy/sztv-24725.m3u8
 #EXTINF:-1 tvg-name="广东卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/广东卫视4K.png",广东卫视
 http://192.168.3.91:1905/608831231
 #EXTINF:-1 tvg-name="四川卫视" group-title="卫视频道" tvg-logo="https://wfg2000.github.io/epg/icon/四川卫视4K.png",四川卫视
-rhttp://192.168.3.91:1905/relay/ysp-scws.m3u8
+http://192.168.3.91:50003/play/index.m3u8?sign=9hc79oUKDqZtp%2FKhMnrHCONQU12G6Klc5g9k2gh7%2F0KOhG0gp5MTMDzsVf%2FyEn6W
 #EXTINF:-1 tvg-name="安徽卫视" group-title="卫视频道" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/anhui.png",安徽卫视
-http://192.168.3.91:1905/proxy/anhui-ahwssx.m3u8
+http://192.168.3.91:50003/play/index.m3u8?sign=nhOE%2B7ciXQvhBpPb398g0NIHwl8g09vBPqZyPx1h2Ny56l5Xh%2FwFYJ92el0ewU%2FK
 #EXTINF:-1 tvg-name="湖北卫视" group-title="卫视频道" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/hubei.png",湖北卫视
 http://192.168.3.91:1905/947472496
 #EXTINF:-1 tvg-name="江西卫视" group-title="卫视频道" tvg-logo="http://epg.51zmt.top:8000/tb1/ws/jiangxi.png",江西卫视
@@ -110,27 +110,24 @@ http://192.168.3.91:1905/609154353
 #EXTINF:-1 tvg-id="ch00000000000000001021" tvg-name="山东体育" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/山东体育.png"  group-title="山东频道",山东体育
 http://192.168.3.91:1905/iqilu-typd
 
-#EXTINF:-1 tvg-name="临沂综合" group-title="山东频道" tvg-logo="https://wfg2000.github.io/epg/icon/临沂综合.png",临沂综合
-rtsp://60.214.235.77:1554/iptv/import/Tvod/iptv/001/001/ch15111215111453039260.rsc/90240_Uni.sdp
-#EXTINF:-1 tvg-name="临沂经济" group-title="山东频道" tvg-logo="https://wfg2000.github.io/epg/icon/临沂经济.png",临沂经济
-rtsp://60.214.235.77:1554/iptv/import/Tvod/iptv/001/001/ch15111716392179568846.rsc/90243_Uni.sdp
+
 
 #EXTINF:-1 tvg-id="ch00000000000000001286" tvg-name="CHC家庭影院" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CHC家庭影院.png" group-title="影视频道",CHC家庭影院
-http://192.168.3.91:1905/644368373
+http://192.168.3.91:50003/play/index.m3u8?sign=yigt61P8W45oHK4m%2BgCMcvHiJLJWG6xK0F6I9PKp6RhIhEHGyvGfURsS34%2FookyZ%2BeKBvml%2BgYcs0rOTfuTwrQ%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001287" tvg-name="CHC动作电影" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CHC动作电影.png" group-title="影视频道",CHC动作电影
-http://192.168.3.91:1905/644368714
+http://192.168.3.91:50003/play/index.m3u8?sign=7a%2BCr4PGjI6fVUMrkRw9PIeQ%2FDxHRXbjLGgcHwAa4PsK4OiLty6NfsvhG7ytshUOEW3VBdBoRSJd04gRkG34Zw%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001288" tvg-name="CHC影迷电影" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/CHC影迷电影.png"  group-title="影视频道",CHC影迷电影
 http://192.168.3.91:1905/952383261
 #EXTINF:-1 tvg-id="ch00000000000000001193" tvg-name="红色影院" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/红色影院.png"  group-title="影视频道",红色影院
-http://192.168.3.91:50003/play/index.m3u8?sign=6EwgAZBK9py5o0AyQxPTLibTmVaGVo%2BWD404boQlvY5ut8si8sIlW9QQ0CcVpRyF
+http://192.168.3.91:50003/play/index.m3u8?sign=C0cTOuZp%2BUICa9i7IsyqD%2FNxlYk6K3q%2B2oiR35TA4N0f2gdiCREQm88twPQNRTGs
 #EXTINF:-1 tvg-id="ch00000000000000001202" tvg-name="家庭影院" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/家庭影院.png"  group-title="影视频道",家庭影院
-http://192.168.3.91:50003/play/index.m3u8?sign=i%2Bm%2Fok5ze%2BjI7fr%2FIXXnh1UysFumvN9ksXM4fM2kEsDe8AKsRgD81NR%2FsQ0Plx%2BJ
+http://192.168.3.91:50003/play/index.m3u8?sign=5%2B2PMOz%2B6MjEs9SqmDUWZoU8B3rqkc21kE8VdauiwKVn8lg8eqWs6HNcEmPfyGkkgbcfNwxaZQe3nlW7xE4JgA%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001204" tvg-name="喜剧影院" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/喜剧影院.png"  group-title="影视频道",喜剧影院
-rtsp://60.214.235.76:1554/iptv/import/Tvod/iptv/001/001/ch15090916165898699737.rsc/69049_Uni.sdp
+http://192.168.3.91:50003/play/index.m3u8?sign=McyZhFF6nAUhxm52oPx%2F0XaVP%2BmwzOxa6aYd2gk8IBZnbZCPQvoSbdUpJzCeAYpLTc2YvLeodUmgF8CeIc7otw%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001205" tvg-name="动作影院" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/动作影院.png"  group-title="影视频道",动作影院
-rtsp://60.214.235.76:1554/iptv/import/Tvod/iptv/001/001/ch15090916164124642866.rsc/81496_Uni.sdp
+http://192.168.3.91:50003/play/index.m3u8?sign=HS%2FbqVhORL8sDU6yY%2B4tYnrkh1JSI0%2B2gwJWcBzb4SKkx%2FVI7hNLOw63Vov9cml%2FR%2Bx489glXugoATBGDRZvtw%3D%3D
 #EXTINF:-1 tvg-id="ch00000000000000001127" tvg-name="经典电影" tvg-logo="https://raw.githubusercontent.com/sggc/SDU-IPTV-PRO/main/logo/经典电影.png"  group-title="影视频道",经典电影
-http://192.168.3.91:50003/play/index.m3u8?sign=qcHU395aDIkv1RFPD7oNAH0n31HSfi0idYNEcmoft2n9%2FQWoSL0OCD%2Bqwu%2FHgwEd
+http://192.168.3.91:50003/play/index.m3u8?sign=%2FMW%2BdsgCw1JicNZK%2FgrBGHiwRvrNefQ9B64ONVHI42WfW%2BPMVAYIQMjc3M8M2a80otlgDrdqh%2FwsweLu96QdOw%3D%3D
 
 
 #EXTINF:-1 group-title="虎牙电影" tvg-logo="https://wfg2000.github.io/epg/icon/动作枪战.png",动作枪战
